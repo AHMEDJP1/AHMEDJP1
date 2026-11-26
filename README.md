@@ -4,7 +4,7 @@
 💻 Aspiring Software Engineer | AI & System Development Enthusiast
 ---
 ### 🚀 About Me
-* 🌏 Multilingual: Arabic 🇸🇦 | Japanese 🇯🇵 (N1) | English 🇬🇧 (TOEIC 710)
+* 🌏 Multilingual: Arabic 🇸🇦 | Japanese 🇯🇵 (N1) | English 🇬🇧 (TOEIC 725)
 * 💡 Passionate about building systems and solving real-world problems
 * 🔍 Interested in AI, Backend Development, and Security
 * 🎯 Goal: Become a global Software Engineer
